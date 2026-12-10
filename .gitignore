@@ -1,0 +1,67 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Project data: never commit footage or datasets
+data/*
+!data/README.md
+!data/samples/
+data/samples/*
+!data/samples/README.md
+
+# Model weights and outputs
+*.pt
+*.pth
+*.onnx
+*.engine
+weights/
+runs/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/

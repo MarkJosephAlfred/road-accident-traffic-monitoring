@@ -1,0 +1,20 @@
+# Unpinned on purpose: agree versions as a team and pin them once the pipeline runs.
+# Module 1
+ultralytics        # YOLO detection
+opencv-python      # video I/O, drawing, image ops
+numpy
+
+# Module 2
+# ByteTrack ships with ultralytics; add a standalone tracker package only if we go that way.
+
+# Modules 3 and 4
+# pure Python + numpy on top of the track stream
+
+# Module 5
+# sqlite3 is in the standard library
+
+# Module 6
+# tkinter is in the standard library
+
+# Dev
+pytest
