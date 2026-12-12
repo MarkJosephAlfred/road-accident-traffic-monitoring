@@ -1,6 +1,6 @@
 # Module 1: Vehicle Detection
 
-**Tech:** YOLO + OpenCV. **Owner:** _unassigned_.
+**Tech:** YOLO + OpenCV. **Owner:** _Kirollos Remon_.
 
 ## What belongs here
 
