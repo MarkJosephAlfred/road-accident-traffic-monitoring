@@ -40,6 +40,11 @@ Everything is plain Python dicts / JSON so modules stay independent.
   centroid trail (the last N frames).
 - This stream is the **only** input to modules 3 and 4.
 
+> Note (modules 3 and 4, Dec 2026): module 2 currently emits `position`,
+> `frame` and `speed` instead of `centroid`, `frame_id` and `velocity_px`.
+> Modules 3 and 4 accept either shape so nothing is blocked, but module 2
+> should be brought in line with this contract when its owner is next in it.
+
 ## 3. Accident event (module 3 -> module 5)
 
 ```json

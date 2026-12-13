@@ -6,9 +6,9 @@ them, and turns that into two things: **possible accidents** and **traffic
 blockages / congestion**. Incidents go into a database, alerts fire, and a
 dashboard shows what is happening.
 
-**Status: skeleton.** This repository holds the folder structure, the module
-interfaces and this README. The code is not written yet. Each owner fills in
-their own module.
+**Status: modules 1, 2, 3 and 4 have code.** Detection and tracking are in
+place, and accident detection and traffic analysis read the track stream and
+emit their events. The database/alerts and dashboard modules are still to come.
 
 ## Pipeline
 
@@ -61,7 +61,17 @@ code, so nobody's module breaks silently.
 
 ## Running it
 
-Nothing runs yet. When module 1 lands, add the real commands here.
+Modules 3 and 4 each run on synthetic tracks, so they work without footage:
+
+```bash
+python src/03_accident_detection/accident_detection.py    # one synthetic crash
+python src/04_traffic_analysis/traffic_analysis.py        # one synthetic blockage
+python tests/test_accident_detection.py                   # no video, no GPU
+python tests/test_traffic_analysis.py
+```
+
+Both read the track stream from module 2, so they drop into the pipeline as
+soon as a video path and the YOLO weights are in place.
 
 Dependencies (unpinned on purpose, agree versions as a team):
 `pip install -r requirements.txt`
@@ -70,6 +80,6 @@ Dependencies (unpinned on purpose, agree versions as a team):
 
 - **No video or datasets in git.** `data/` holds a README and small samples only.
 - **Stay inside your module.** Import the contracts, not each other's internals.
-- **Modules 3 and 4 are placeholders** until Mark pushes his code. Do not
-  fill them in for him.
+- **Stay out of another owner's module.** Modules 3 and 4 are Mark's and are
+  in. Talk to him before changing them.
 - Keep this README true. If a module lands, update its row and the status line.
